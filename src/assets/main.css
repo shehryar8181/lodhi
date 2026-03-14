@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+    --primary-color: #125BAA;
+    --second-primary: #77C2EA;
+    --button-hover: #4f4f4f;
+    --grad-color: linear-gradient(94deg, rgb(49, 57, 169) 0%, rgba(255, 255, 255, 1) 100%);
+}
+
+* {
+    font-family: 'Inter';
+}
+
+body {
+    background-color: #1e1e1e;
+    overflow-x: hidden;
+}
+
+.theme_btn {
+    background-color: #000 !important;
+    color: #fff !important;
+    transition: all 0.3s ease;
+}
+
+/* .theme_btn:hover {
+    background-color: var(--button-hover);
+    color: #fff;
+} */
+
+.tilted-video {
+    transform: perspective(2000px) rotateX(10deg) rotateY(-8deg) rotateZ(1deg);
+    transform-style: preserve-3d;
+}
+
+@layer utilities {
+    h1 {
+        @apply text-4xl lg:text-[3vw];
+    }
+
+    h2 {
+        @apply text-3xl lg:text-[3vw];
+    }
+
+    h3 {
+        @apply text-[22px] lg:text-[2.2vw];
+    }
+
+    h4 {
+        @apply text-[12px] md:text-[16px] lg:text-[1.2vw];
+    }
+
+    /* .router-link-active {
+        @apply text-[12px] md:text-[14px] lg:text-[.8vw] font-[500]
+    } */
+
+    p {
+        @apply text-[16px] lg:text-[1.1vw]
+    }
+
+    /* span {
+        @apply text-[12px] lg:text-[1vw]
+    } */
+}
